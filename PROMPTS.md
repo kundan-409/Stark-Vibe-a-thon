@@ -40,6 +40,24 @@ My own instruction, added under the brief (verbatim):
 
 **Accepted / modified:** Modified. The spelling that works was used.
 
+### Prompt 3 — Run the project
+**Prompt used (verbatim):**
+> you can run this project
+
+**What happened:** The AI confirmed the production server (`npm start`) was already answering on http://localhost:3000 and reloaded the demo data so the times matched the current time. **Accepted.**
+
+### Prompt 4 — Clear demo data
+**Prompt used (verbatim):**
+> you can clear the data just keep recently added data in that
+
+**What happened:** The AI listed the rows by creation time. Only one booking had been added by hand after the demo reset (4 people, 8:30 PM). It deleted the 24 demo bookings and 2 waiting-list entries in one transaction, kept the 12 tables (the floor plan) and the hand-made booking, and cleared the cleaning flags. **Accepted.**
+
+### Prompt 5 — Push to the repository
+**Prompt used (verbatim):**
+> you can push all the code on this repo Stark-Vibe-a-thon
+
+**What happened:** The AI found the GitHub account set up on this machine, checked that `Kundan-409/Stark-Vibe-a-thon` already had an initial commit (a one-line README), merged that history without force-pushing, checked that no secrets were tracked (only `.env.example`), and pushed `main`. **Accepted.**
+
 ---
 
 ## B. AI working steps in the same session (planning, review and debugging)
